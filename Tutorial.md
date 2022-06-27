@@ -1,5 +1,3 @@
-## Tutorial
-
 # Interest Rate Swaps management with Tradista
 
 Tradista can be used to manage a portfolio of several types of financial operations.
