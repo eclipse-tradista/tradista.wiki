@@ -28,4 +28,9 @@ The short name is a code that will represent the counterparty in the trade booki
 
 ![image](https://user-images.githubusercontent.com/26181104/175934001-8badc4c0-9905-4458-8998-dfbf4baa57bd.png)
 
-(Work in progress)
+## 3. Create curves
+
+Next step is to create curves in Tradista. Usually, curves are imported from Market Data providers or generated from prices of underlying products as bonds or swaps.
+For this tutorial, we will manually create curves in Tradista.
+
+(work in progress)
