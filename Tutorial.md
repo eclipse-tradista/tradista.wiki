@@ -33,4 +33,8 @@ The short name is a code that will represent the counterparty in the trade booki
 Next step is to create curves in Tradista. Usually, curves are imported from Market Data providers or generated from prices of underlying products as bonds or swaps.
 For this tutorial, we will manually create curves in Tradista.
 
+We will need for this example two curves. One will be used to discount cashflows in the EURO zone, we will use it to calculate the expected cash flows of our IRS trades, this curve will be named '_Tutorial EUR IR Curve_'. The second curve will be used to estimate the value of the EURIBOR 3M Index in the future, we will name this curve '_Tutorial EURIBOR 3M Curve_'.
+
+With these two curves, we will be able to run Tradista pricers, used to estimate the value of our IRS trades.
+
 (work in progress)
