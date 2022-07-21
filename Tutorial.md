@@ -57,6 +57,8 @@ Proceed similarly for the _Tutorial EURIBOR 3M Curve_ curve. Create it then ente
 
 We have now our curves, set with some dummy points. Next step is to have these curves configured in a Pricing Parameters Set. A Pricing Parameters Set is used to store all configuration items related to pricing, as curves. In many screens of Tradista, we can select which Pricing Parameters Set we want to use to price deals or positions.
 
+## 4. Create a Pricing Parameters Set
+
 Let's create a Pricing Parameters Set. A prerequisite for that is to create a Quote Set. A Quote Set is used to store quotes.
 
 Go to _**Market Data &rarr; Quotes**_
@@ -94,6 +96,8 @@ Then add the "Tutorial EURIBOR 3M Curve" curve as Index Curve for the EURIBOR in
 
 Then save the Pricing Parameters Set.
 
+## 5. Book a deal !
+
 We are now ready to book our first deal ! Don't worry, the previous steps are generally performed only once and will rarely change.
 
 For each product type, a dedicated window can be used to book trades with counterparties defined in the system.
@@ -101,5 +105,48 @@ For each product type, a dedicated window can be used to book trades with counte
 The windows are made of four blocks: a form to enter the trade data, a table showing the market data that can be useful for the trade booking, another form for pricing and a summary of the book content:
 
 ![imagen](https://user-images.githubusercontent.com/26181104/179392773-979a6d7b-e545-4eb6-b152-868b354eff83.png)
+
+Let’s book an IR  Swap. Go to the _**Trades &rarr; IRSwap**_ window.
+
+![imagen](https://user-images.githubusercontent.com/26181104/180264649-4755cf2b-bcb2-414b-b591-eabf797fe78c.png)
+
+Let’s buy an IR Swap where we will receive EURIBOR 3M + 1 bp every 6 months during 3 years and where we will pay 1% at the same frequency. The notional is 1 million. The counterparty is _TUTOCPTY _and the book is _TutorialBook_. The currency is euro. The trade and settlement dates are today. Day Count Convention is 30/360.
+
+![imagen](https://user-images.githubusercontent.com/26181104/180266650-e3d180e9-0f8b-4d2c-bb93-5e0c44d06d34.png)
+
+## 6. Price a deal !
+
+Before saving the trade, it is possible to estimate some pricing measure. Let’s estimate the Fixed Leg Present Value as of today, using the _TutorialPPS_ Pricing Parameters Set. The curves precedently created are used by the pricer to discount the cash flows of the fixed leg and to estimate the value of the EURIBOR 3M  index in the future. In our example, we estimate a Present Value for the Fixed leg equals to 19021 euros. 
+Other measures are available, try them out.
+
+![imagen](https://user-images.githubusercontent.com/26181104/180268182-35fa138f-76df-4f24-9323-96d59e8ce488.png)
+
+## 7. Position Management
+
+In Tradista, you build "Position Definitions", definition made of aggregation criteria and scope. Available Aggregation criteria are book, product type, product and counterparty.
+It is possible to calculate positions in Real Time or on demand.
+
+Create a '_Tuto Pos_' position using the _**Positions &rarr; Position Definitions**_ window. 
+
+![imagen](https://user-images.githubusercontent.com/26181104/180269903-8ebb1d5c-c8a8-4aee-85e6-dda06e775d63.png)
+
+
+This position should be set with the _TutorialBook_ book, the EUR currency, the '_TutorialPPS_' Pricing Parameters Set, the IRSwap product type. Real Time should be unticked.
+
+![imagen](https://user-images.githubusercontent.com/26181104/180270934-10401504-c986-4714-91db-e8c1d659a9f1.png)
+
+Use a Position Calculation job to calculate the position as of today. Go to _**Batch &rarr; Jobs Management**_
+
+![imagen](https://user-images.githubusercontent.com/26181104/180271909-b21d8195-f300-4978-b4e9-4e25ee28e15f.png)
+
+Click on "_Create a new job_"
+
+![imagen](https://user-images.githubusercontent.com/26181104/180272295-49fe39af-4c91-4ab0-b1ba-9215cbea7cda.png)
+
+Name the job "_TutoPos_" and select "_PositionCalculator_" as job type, then click "_Create_".
+
+![imagen](https://user-images.githubusercontent.com/26181104/180272825-b0f0e987-b2cf-4be3-b9f0-2f6bf1100484.png)
+
+
 
  
