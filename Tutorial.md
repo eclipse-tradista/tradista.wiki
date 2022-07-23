@@ -147,6 +147,11 @@ Name the job "_TutoPos_" and select "_PositionCalculator_" as job type, then cli
 
 ![imagen](https://user-images.githubusercontent.com/26181104/180272825-b0f0e987-b2cf-4be3-b9f0-2f6bf1100484.png)
 
+Load the job, set the properties _PositionDefinition_ to _TutoPos_ and _ValueDateTime_ to the current date and time using this format: dd/mm/yyyy hh:mm:ss. 
+
+![image](https://user-images.githubusercontent.com/26181104/180620745-aa080438-ae75-4ff0-939c-f1d2b2c8fb19.png)
+
+
 
 
  
