@@ -151,7 +151,19 @@ Load the job, set the properties _PositionDefinition_ to _TutoPos_ and _ValueDat
 
 ![image](https://user-images.githubusercontent.com/26181104/180620745-aa080438-ae75-4ff0-939c-f1d2b2c8fb19.png)
 
+Yo can now save the job then click Run to execute it.
 
+Open a position report (_Report_ &rarr; _Position_ in the menu)
 
+![image](https://user-images.githubusercontent.com/26181104/180622436-99a24b59-f123-430e-84e1-b9fe78a216e4.png)
+
+Select _TutoPos_ as PositionDefinition and load the result, the calculated position is displayed.
+
+![image](https://user-images.githubusercontent.com/26181104/180622685-189325a2-b8bd-4a7b-9220-fbc69c2f153d.png)
+
+Here we can see the unrealized profit calculated from the IRS trade previously booked.
+Tradista allows to calculate any kind of position this way.
+
+It is the now the end of this tutorial, I hope you appreciated it, you can contact me anytime for questions or comments.
 
  
