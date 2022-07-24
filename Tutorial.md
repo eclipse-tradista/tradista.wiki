@@ -110,7 +110,7 @@ Let’s book an IR  Swap. Go to the _**Trades &rarr; IRSwap**_ window.
 
 ![imagen](https://user-images.githubusercontent.com/26181104/180264649-4755cf2b-bcb2-414b-b591-eabf797fe78c.png)
 
-Let’s buy an IR Swap where we will receive EURIBOR 3M + 1 bp every 6 months during 3 years and where we will pay 1% at the same frequency. The notional is 1 million. The counterparty is _TUTOCPTY _and the book is _TutorialBook_. The currency is euro. The trade and settlement dates are today. Day Count Convention is 30/360.
+Let’s buy an IR Swap where we will receive EURIBOR 3M + 1 bp every 6 months during 3 years and where we will pay 1% at the same frequency. The notional is 1 million. The counterparty is _TUTOCPTY_ and the book is _TutorialBook_. The currency is euro. The trade and settlement dates are today. Day Count Convention is 30/360.
 
 ![imagen](https://user-images.githubusercontent.com/26181104/180266650-e3d180e9-0f8b-4d2c-bb93-5e0c44d06d34.png)
 
@@ -153,7 +153,7 @@ Load the job, set the properties _PositionDefinition_ to _TutoPos_ and _ValueDat
 
 Yo can now save the job then click Run to execute it.
 
-Open a position report (_Report_ &rarr; _Position_ in the menu)
+Open a position report (_**Report &rarr; Position**_ in the menu)
 
 ![image](https://user-images.githubusercontent.com/26181104/180622436-99a24b59-f123-430e-84e1-b9fe78a216e4.png)
 
@@ -164,6 +164,6 @@ Select _TutoPos_ as PositionDefinition and load the result, the calculated posit
 Here we can see the unrealized profit calculated from the IRS trade previously booked.
 Tradista allows to calculate any kind of position this way.
 
-It is the now the end of this tutorial, I hope you appreciated it, you can contact me anytime for questions or comments.
+It is now the end of this tutorial, I hope you appreciated it, you can contact me anytime for questions or comments.
 
  
