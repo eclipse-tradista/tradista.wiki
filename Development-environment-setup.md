@@ -65,6 +65,14 @@ Notes:
 The above instructions are IDE-agnostic, this said you may want to build & deploy using your favorite IDE. 
 For example, the Eclipse Tradista project uses Eclipse IDE with its built-in Maven support (m2e) and the JBoss Tools plugin for WildFly support.
 
+# Log into Tradista
+
+When both the database and the server are up (with all 6 applications deployed), you can log into Tradista.
+
+There are two clients: a web one, that can be accessed from there: http://localhost:8080/web and a JavaFX one that can be started using _startTradistaClient.bat_ (or _startTradistaClient.sh_ on Linux) from the **_tradista-client_** project.
+
+If you have imported the dummy data in database, you can use _test/test_ as login/password to log into Tradista, otherwise a user will have to be created in the database (see _insertData.txt_ in the **_tradista-db-setup_** project for examples).
+
 # Recap of the prerequisites
 
 Apache Derby 10.17.0.1: https://dlcdn.apache.org//db/derby/db-derby-10.17.1.0/db-derby-10.17.1.0-bin.zip
@@ -75,7 +83,9 @@ Java 24 (or higher): https://adoptium.net/fr/temurin/releases?version=24
 
 Maven 3: https://maven.apache.org/download.cgi 
 
-Environment variables : `DERBY_HOME `and `WIDLFLY_HOME `to be set
+Environment variables : `DERBY_HOME` and `WIDLFLY_HOME` to be set
+
+Tradista version in _tradista-version.txt_ (**_tradista-scripts-common_** project). The version is used by several scripts.
 
 # Coding guidelines:
 
