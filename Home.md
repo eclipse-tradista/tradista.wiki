@@ -13,7 +13,7 @@ Explore the three core sections of our documentation:
 ### 🚀 Getting Started
 | Guide | Description | Target Audience |
 | :--- | :--- | :--- |
-| [💻 Dev Environment Setup](Development-environment-setup) | Step-by-step procedure to configure your local development environment (JDK, WildFly, database). | Developers |
+| [💻 Dev Environment Setup](Development-Environment-setup) | Step-by-step procedure to configure your local development environment (JDK, WildFly, database). | Developers |
 | [🎓 Getting Started Tutorial](Tutorial) | A comprehensive walkthrough to understand core concepts and execute your first operations in Tradista. | Users / Developers |
 
 ### 🛡️ Architecture & Security
