@@ -19,7 +19,7 @@ Explore the three core sections of our documentation:
 ### 🛡️ Architecture & Security
 | Guide | Description | Target Audience |
 | :--- | :--- | :--- |
-| [🔌 Interception Framework](Interception-Framework) | Deep dive into our declarative, annotation-driven system for authorization, segregation, and exception handling. | Developers |
+| [🔌 Interception Framework](interception-Framework) | Deep dive into our declarative, annotation-driven system for authorization, segregation, and exception handling. | Developers |
 
 ---
 
