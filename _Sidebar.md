@@ -2,7 +2,7 @@
 *   [🏠 Home](Home)
 ---
 #### 🚀 Getting Started
-*   [💻 Dev Environment Setup](Developer-Environment-Setup)
+*   [💻 Dev Environment Setup](Development-Environment-setup)
 *   [🎓 Getting Started Tutorial](Tutorial)
 ---
 #### 🛡️ Core Architecture
