@@ -1,1 +1,29 @@
-Welcome to the tradista wiki!
+# 🏛️ Welcome to the Tradista Wiki
+
+Welcome to the official documentation space for **Tradista**, the modular and extensible platform for trading, risk management, and financial operations.
+
+Here you will find our core technical resources and guides to help you set up, learn, and extend the system.
+
+---
+
+## 🗺️ Documentation Directory
+
+Explore the three core sections of our documentation:
+
+### 🚀 Getting Started
+| Guide | Description | Target Audience |
+| :--- | :--- | :--- |
+| [💻 Dev Environment Setup](Developer-Environment-Setup) | Step-by-step procedure to configure your local development environment (JDK, WildFly, database). | Developers |
+| [🎓 Getting Started Tutorial](Getting-Started-Tutorial) | A comprehensive walkthrough to understand core concepts and execute your first operations in Tradista. | Users / Developers |
+
+### 🛡️ Architecture & Security
+| Guide | Description | Target Audience |
+| :--- | :--- | :--- |
+| [🔌 Interception Framework](Interception-Framework) | Deep dive into our declarative, annotation-driven system for authorization, segregation, and exception handling. | Developers |
+
+---
+
+> [!TIP]
+> **Looking for the codebase?**
+> * Refer to the [main README file](file:///c:/Pro/Tradista/Workspace/tradista/README.md) for a quick overview of the repository.
+> * Visit our GitHub Issues section to report bugs or submit feature requests.
