@@ -1,6 +1,6 @@
-# 🏛️ Welcome to the Tradista Wiki
+# 🏛️ Welcome to the Eclipse Tradista Wiki
 
-Welcome to the official documentation space for **Tradista**, the modular and extensible platform for trading, risk management, and financial operations.
+Welcome to the official documentation space for **Eclipse Tradista**, the modular and extensible platform for trading, risk management, and financial operations.
 
 Here you will find our core technical resources and guides to help you set up, learn, and extend the system.
 
