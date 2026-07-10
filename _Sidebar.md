@@ -5,8 +5,8 @@
 *   [💻 Dev Environment Setup](Development-Environment-setup)
 *   [🎓 Getting Started Tutorial](Tutorial)
 ---
-### 📖 User Guides
-| [📊 Ratings Management](Ratings-User-Guide)
+#### 📖 User Guides
+*   [📊 Ratings Management](Ratings-User-Guide)
 ---
 #### 🛡️ Core Architecture
 *   [🔌 Interception Framework](Interception-Framework)
