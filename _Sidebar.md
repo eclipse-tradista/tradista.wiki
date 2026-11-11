@@ -10,3 +10,4 @@
 ---
 #### 🛡️ Core Architecture
 *   [🔌 Interception Framework](Interception-Framework)
+*   [📐 Entity Design Guidelines](entity-Design-Guidelines)
