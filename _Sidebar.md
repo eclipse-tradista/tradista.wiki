@@ -6,6 +6,7 @@
 *   [🎓 Getting Started Tutorial](Tutorial)
 ---
 #### 📖 User Guides
+*   [📈 Trades](Trades-User-Guide) 
 *   [📊 Ratings Management](Ratings-User-Guide)
 ---
 #### 🛡️ Core Architecture
