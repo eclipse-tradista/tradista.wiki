@@ -2,7 +2,7 @@
 
 This guide explains how to book, manage, price, and forecast **Commercial Trades** in Eclipse Tradista.
 
-![Commercial Trade Screen](images/commercial_trade_screen.jpg)
+<img width="1024" height="597" alt="Commercial Trade Screen" src="https://github.com/user-attachments/assets/574ba457-00f3-46bd-b8b9-c69b1f76130c" />
 
 ---
 
