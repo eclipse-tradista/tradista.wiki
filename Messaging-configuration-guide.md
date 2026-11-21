@@ -26,7 +26,7 @@ This tab defines which **Listeners** receive each **Event Type**:
 2. Use the picklist to move listeners between **Available** and **Subscribed** (target) lists.
 3. Click **Save Subscriptions** to persist the routing configuration.
 
-<img width="1017" height="805" alt="Event Routing & Subscriptions" src="https://github.com/user-attachments/assets/34ce715b-5322-4b77-9a82-69f0a7f97f60" />
+<img alt="Event Routing & Subscriptions" src="https://github.com/user-attachments/assets/34ce715b-5322-4b77-9a82-69f0a7f97f60" />
 
 #### Default Subscriptions
 Out of the box, Eclipse Tradista initializes the following subscriptions:
@@ -50,7 +50,7 @@ From this tab, administrators can:
 * Delete a listener using the trash action button.
 * Register a new listener in the **Add New Listener** panel and click **Add Listener**.
 
-<img width="1024" height="908" alt="Listeners & Pollers" src="https://github.com/user-attachments/assets/521213f6-3e15-466e-8c29-4566ce25110c" />
+<img alt="Listeners & Pollers" src="https://github.com/user-attachments/assets/521213f6-3e15-466e-8c29-4566ce25110c" />
 
 ---
 
@@ -67,4 +67,4 @@ This tab allows registering message filters and assigning them to specific liste
 #### Default Filters
 Out of the box, Eclipse Tradista registers the `isAllocatedTrade` filter (filtering allocated trades) and assigns it to `tradeCaptureReportExporter`.
 
-<img width="991" height="1024" alt="Filters & Assignments" src="https://github.com/user-attachments/assets/eea0a325-4c35-4beb-b302-4c2edc3979fd" />
+<img alt="Filters & Assignments" src="https://github.com/user-attachments/assets/eea0a325-4c35-4beb-b302-4c2edc3979fd" />
